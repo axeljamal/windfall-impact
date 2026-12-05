@@ -10,9 +10,15 @@ import './globals.css';
 // Windfall app's @expo-google-fonts/caprasimo package, so the build needs no network.
 const caprasimo = localFont({ src: '../fonts/Caprasimo_400Regular.ttf', variable: '--font-caprasimo', display: 'swap' });
 
+const DESCRIPTION = 'What the Windfall pilot in Brighton & Hove is doing with surplus food: suppers, chairs, neighbourhoods and where the food comes from. Sample data from the pilot demo.';
+
+// Search and sharing (2026-12-05): absolute URLs come from metadataBase; each page sets its own canonical.
 export const metadata: Metadata = {
-  title: { default: 'Windfall Impact', template: '%s · Windfall Impact' },
-  description: 'What the Windfall pilot in Brighton & Hove is doing with surplus food: suppers, chairs, neighbourhoods and where the food comes from. Sample data from the pilot demo.',
+  metadataBase: new URL('https://windfall-impact.marea-dvipa.uk'),
+  title: { default: 'Windfall Impact · Surplus food suppers in Brighton & Hove', template: '%s · Windfall Impact' },
+  description: DESCRIPTION,
+  openGraph: { type: 'website', siteName: 'Windfall Impact', title: 'Windfall Impact', description: DESCRIPTION, images: [{ url: '/pip-wave.png', width: 240, height: 240, alt: 'Pip, the Windfall apple, waving' }] },
+  twitter: { card: 'summary' },
 };
 
 export const viewport: Viewport = {

@@ -1,9 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AreaChart } from '@/components/AreaChart';
 import { ChartCard } from '@/components/ChartCard';
 import { Donut, PartsBar, StackedBars, StepArea, type Series } from '@/components/charts';
 import { SampleTag } from '@/components/SampleTag';
 import { getImpact } from '@/lib/impact';
+
+export const metadata: Metadata = { alternates: { canonical: '/' } };
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
 

@@ -6,6 +6,7 @@ import { getImpact } from '@/lib/impact';
 export const metadata: Metadata = {
   title: 'How these numbers are made',
   description: 'Where each number on the Windfall Impact dashboard comes from, and what is not counted yet.',
+  alternates: { canonical: '/method/' },
 };
 
 const code = 'rounded bg-tint px-1 py-0.5 font-mono text-[13px]';
